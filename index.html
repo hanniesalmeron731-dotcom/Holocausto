@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escritores sobrevivientes del Holocausto</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      color: #222;
+    }
+
+    header {
+      background-color: #1a1a40;
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 30px auto;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .author {
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    .author img {
+      width: 250px;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .info {
+      flex: 1;
+      min-width: 250px;
+    }
+
+    h2 {
+      color: #1a1a40;
+      margin-bottom: 5px;
+    }
+
+    .fechas {
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-weight: bold;
+      color: #444;
+      margin-top: 10px;
+      margin-bottom: 5px;
+    }
+
+    blockquote {
+      background-color: #f0f0f8;
+      border-left: 5px solid #1a1a40;
+      padding: 10px 15px;
+      margin: 10px 0;
+      border-radius: 5px;
+      font-style: italic;
+    }
+
+    footer {
+      text-align: center;
+      background-color: #1a1a40;
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .author {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+      }
+      .author img {
+        width: 80%;
+        height: auto;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Escritores sobrevivientes del Holocausto</h1>
+    <p>Sus vidas, obras y testimonios que marcaron la historia</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Elie Wiesel -->
+    <section class="author">
+      <img src="img/Elie Wiesel.jpg" alt="Elie Wiesel">
+      <div class="info">
+        <h2>Elie Wiesel</h2>
+        <p class="fechas">Nació: 30 de septiembre de 1928 — Falleció: 2 de julio de 2016</p>
+
+        <p class="section-title">Biografía:</p>
+        <p>Elie Wiesel fue un escritor, profesor y sobreviviente rumano del Holocausto. Pasó por los campos de concentración de Auschwitz y Buchenwald. Dedicó su vida a recordar lo vivido y a luchar contra el olvido y la indiferencia.</p>
+
+        <p class="section-title">Prólogo de su libro:</p>
+        <p>Su libro más famoso, <em>"La noche"</em>, relata con crudeza y humanidad los horrores que vivió en los campos de concentración. Wiesel quiso dejar constancia de lo ocurrido para que nunca vuelva a repetirse.</p>
+
+        <p class="section-title">Por qué fue famoso:</p>
+        <p>Su obra se volvió símbolo universal del testimonio del Holocausto y le valió el Premio Nobel de la Paz en 1986 por su compromiso con la memoria y la justicia.</p>
+
+        <p class="section-title">Testimonio:</p>
+        <blockquote>"Para el sobreviviente que elige testificar, no existe un deber más grande que contar la verdad."</blockquote>
+      </div>
+    </section>
+
+    <!-- Primo Levi -->
+    <section class="author">
+      <img src="img/Primo Levi.jpg" alt="Primo Levi">
+      <div class="info">
+        <h2>Primo Levi</h2>
+        <p class="fechas">Nació: 31 de julio de 1919 — Falleció: 11 de abril de 1987</p>
+
+        <p class="section-title">Biografía:</p>
+        <p>Primo Levi fue un químico y escritor italiano que sobrevivió al campo de concentración de Auschwitz. A través de su escritura, buscó comprender la deshumanización que presenció.</p>
+
+        <p class="section-title">Prólogo de su libro:</p>
+        <p>En su obra <em>"Si esto es un hombre"</em>, Levi analiza las condiciones del campo y cómo el horror destruye la dignidad humana. Su prólogo advierte al lector sobre la importancia de no olvidar.</p>
+
+        <p class="section-title">Por qué fue famoso:</p>
+        <p>Su claridad, reflexión filosófica y mirada humana convirtieron su libro en uno de los testimonios más respetados sobre el Holocausto.</p>
+
+        <p class="section-title">Testimonio:</p>
+        <blockquote>"Comprender es imposible, pero conocer es necesario."</blockquote>
+      </div>
+    </section>
+
+    <!-- Imre Kertész -->
+    <section class="author">
+      <img src="img/Imre Kertész.jpg" alt="Imre Kertész">
+      <div class="info">
+        <h2>Imre Kertész</h2>
+        <p class="fechas">Nació: 9 de noviembre de 1929 — Falleció: 31 de marzo de 2016</p>
+
+        <p class="section-title">Biografía:</p>
+        <p>Imre Kertész fue un escritor húngaro que sobrevivió a Auschwitz y Buchenwald. Sus experiencias marcaron profundamente su obra literaria y lo llevaron a ganar el Premio Nobel de Literatura en 2002.</p>
+
+        <p class="section-title">Prólogo de su libro:</p>
+        <p>Su novela <em>"Sin destino"</em> presenta la historia de un joven que es llevado a un campo de concentración. Kertész describe cómo la vida cotidiana en el horror se vuelve parte de la existencia.</p>
+
+        <p class="section-title">Por qué fue famoso:</p>
+        <p>Por su estilo sobrio y reflexivo, que muestra cómo el individuo se enfrenta a la pérdida de libertad y de identidad en tiempos de opresión.</p>
+
+        <p class="section-title">Testimonio:</p>
+        <blockquote>"Mi vida entera ha sido un intento de entender el destino impuesto."</blockquote>
+      </div>
+    </section>
+
+    <!-- Charlotte Delbo -->
+    <section class="author">
+      <img src="img/Charlotte Delbo.jpg" alt="Charlotte Delbo">
+      <div class="info">
+        <h2>Charlotte Delbo</h2>
+        <p class="fechas">Nació: 10 de junio de 1913 — Falleció: 1 de marzo de 1985</p>
+
+        <p class="section-title">Biografía:</p>
+        <p>Charlotte Delbo fue una escritora y activista francesa que formó parte de la Resistencia. Fue deportada a Auschwitz y posteriormente a Ravensbrück, experiencias que inspiraron su obra.</p>
+
+        <p class="section-title">Prólogo de su libro:</p>
+        <p>En <em>"Auschwitz y después"</em>, Delbo mezcla prosa y poesía para transmitir el sufrimiento, la pérdida y la memoria colectiva de las mujeres deportadas.</p>
+
+        <p class="section-title">Por qué fue famosa:</p>
+        <p>Su estilo poético y su mirada femenina dieron una nueva voz a los testimonios del Holocausto, mostrando la fuerza y vulnerabilidad de las mujeres en los campos.</p>
+
+        <p class="section-title">Testimonio:</p>
+        <blockquote>"Nadie vuelve de Auschwitz; quienes regresan son otros, distintos para siempre."</blockquote>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2025 Proyecto escolar — Escritores sobrevivientes del Holocausto
+    </p> author Hannie Salmerón - G12
+  </footer>
+
+</body>
+</html>
+
